@@ -8,6 +8,7 @@
 
 #import "FMDatabaseQueue.h"
 #import "FMDatabase.h"
+#import "FMDatabase+InMemoryOnDiskIO.h"
 
 #if FMDB_SQLITE_STANDALONE
 #import <sqlite3/sqlite3.h>
@@ -309,6 +310,10 @@ static const void * const kDispatchQueueSpecificKey = &kDispatchQueueSpecificKey
     FMDBRelease(self);
     
     return result;
+}
+
+- (BOOL)readFromFile:(NSString*)filePath {
+    [[self database] readFromFile:filePath];
 }
 
 @end
