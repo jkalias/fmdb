@@ -9,3 +9,4 @@ FOUNDATION_EXPORT const unsigned char FMDBVersionString[];
 #import "FMDatabaseQueue.h"
 #import "FMDatabasePool.h"
 #import "FMDatabase+SQLCipher.h"
+#import "FMDatabase+InMemoryOnDiskIO.h"

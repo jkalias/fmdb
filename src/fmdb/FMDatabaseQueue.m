@@ -315,7 +315,7 @@ static const void * const kDispatchQueueSpecificKey = &kDispatchQueueSpecificKey
 }
 
 - (BOOL)readFromFile:(NSString*)filePath {
-    [[self database] readFromFile:filePath];
+    return [[self database] readFromFile:filePath];
 }
 
 @end
