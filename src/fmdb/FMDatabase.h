@@ -839,62 +839,6 @@ func executeUpdate(sql: String, values: [Any]?) throws -> Bool { }
 
 - (BOOL)interrupt;
 
-///-------------------------
-/// @name Encryption methods
-///-------------------------
-
-/** Set encryption key.
- 
- @param key The key to be used.
-
- @return @c YES if success, @c NO on error.
-
- @see https://www.zetetic.net/sqlcipher/
- 
- @warning You need to have purchased the sqlite encryption extensions for this method to work.
- */
-
-- (BOOL)setKey:(NSString*)key;
-
-/** Reset encryption key
-
- @param key The key to be used.
-
- @return @c YES if success, @c NO on error.
-
- @see https://www.zetetic.net/sqlcipher/
-
- @warning You need to have purchased the sqlite encryption extensions for this method to work.
- */
-
-- (BOOL)rekey:(NSString*)key;
-
-/** Set encryption key using `keyData`.
- 
- @param keyData The @c NSData  to be used.
-
- @return @c YES if success, @c NO on error.
-
- @see https://www.zetetic.net/sqlcipher/
- 
- @warning You need to have purchased the sqlite encryption extensions for this method to work.
- */
-
-- (BOOL)setKeyWithData:(NSData *)keyData;
-
-/** Reset encryption key using `keyData`.
-
- @param keyData The @c NSData  to be used.
-
- @return @c YES if success, @c NO on error.
-
- @see https://www.zetetic.net/sqlcipher/
-
- @warning You need to have purchased the sqlite encryption extensions for this method to work.
- */
-
-- (BOOL)rekeyWithData:(NSData *)keyData;
-
 
 ///------------------------------
 /// @name General inquiry methods
@@ -1123,7 +1067,7 @@ func executeUpdate(sql: String, values: [Any]?) throws -> Bool { }
 
 + (NSString*)sqliteLibVersion;
 
-/// The FMDB version number as a string in the form of @c "2.7.8" .
+/// The FMDB version number as a string in the form of @c "2.7.12" .
 ///
 /// If you want to compare version number strings, you can use NSNumericSearch option:
 ///
